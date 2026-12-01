@@ -133,7 +133,7 @@ Always use the current team name in your writing, never the key.
 | t.4 | Tony | |
 | t.5 | Liam | |
 | t.6 | Matthew | |
-| t.7 | Charles | |
+| t.7 | Syd | Took over from the previous owner in November 2026 (welcomed in the Week 9 recap). Results before week 8 were not his |
 | t.8 | Jon | |
 | t.9 | Armin | |
 | t.10 | Morgan | |
